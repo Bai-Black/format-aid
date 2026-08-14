@@ -1,0 +1,9 @@
+{
+  "id": "format-aid",
+  "name": "Format Aid",
+  "version": "1.0.0",
+  "minAppVersion": "1.6.0",
+  "description": "统一中文正文的段首、段间距、回车和选区格式化行为。",
+  "author": "Bai.Black",
+  "isDesktopOnly": false
+}
