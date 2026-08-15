@@ -4,6 +4,20 @@ Format Aid 是一个面向中文正文写作的 Obsidian 插件，用于统一�
 
 > 渲染功能只改变显示效果，不会修改 Markdown 文件。只有自动编辑功能和右键“格式化文本”会改动源文件。
 
+## 效果预览
+
+### 阅读视图
+
+段首和段间距会按照统一规则显示，同时保持 Markdown 源文件不变。
+
+![Format Aid 阅读视图排版效果](assets/reading-view.png)
+
+### 设置界面
+
+渲染、自动编辑和右键格式化标准均可独立配置。
+
+![Format Aid 设置界面](assets/settings.png)
+
 ## 功能
 
 ### 统一渲染
